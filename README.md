@@ -1,3 +1,11 @@
+## 使い方
+```mcfunction
+/scoreboard players set @s reizo_PlayerMotion_lib.ColSlime_Power <飛ばしたい力の数>
+```
+```mcfunction
+/function #reizo_player.motion_lib:_
+```
+
 
 ## 参考作品
 <a URL="https://github.com/Chuzume/Momentum-Hookshot">
