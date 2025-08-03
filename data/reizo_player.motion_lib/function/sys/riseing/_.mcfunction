@@ -3,7 +3,7 @@
     # Powerの値を計算用スコアに移動
     scoreboard players operation $Power reizo_PlayerMotion_lib.Temp = @s reizo_PlayerMotion_lib.ColSlime_Power
     # 計算用にスコアをset
-    scoreboard players set $DefaultPower reizo_PlayerMotion_lib.Temp 15
+    scoreboard players set $DefaultPower reizo_PlayerMotion_lib.Temp 18
     # ここでようやく計算
     scoreboard players operation $Power reizo_PlayerMotion_lib.Temp *= $DefaultPower reizo_PlayerMotion_lib.Temp
     # 飛ばす用に0.001倍やで～
